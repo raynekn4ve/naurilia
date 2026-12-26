@@ -1,0 +1,1 @@
+**Akrus Kyris** is a [[Tiefling]] [[Blood Hunter]] 
