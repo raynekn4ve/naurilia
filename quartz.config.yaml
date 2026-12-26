@@ -107,8 +107,7 @@ plugins:
     enabled: true
     options:
       theme: its-theme
-      mode: both
-      variation: ttrpg-dnd
+      styleSettings: ./style-settings.json
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
