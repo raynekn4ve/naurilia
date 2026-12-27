@@ -1,0 +1,1 @@
+Zhui'xing is the *chaotic* **greater goddess** of constellations and fate, presiding over the Domain of **Trickery**. Her main region of worship is Xae'shun, Her followers being the Zhuitús.

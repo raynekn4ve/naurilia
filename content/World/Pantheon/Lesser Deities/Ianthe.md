@@ -1,0 +1,1 @@
+Ianthe is the **lesser god** and herald of the sea monsters, presiding over the Domain of **Tempest**. His main region of worship is [[Zakotar]] and [[Aeythrea]], His followers being the Iantheans. 

@@ -1,0 +1,1 @@
+Cain is the **lesser god** of hypnosis, deception, and performance. His main region of worship is [[Aeythrea]] and [[Serkovo]], His followers being Cainists.

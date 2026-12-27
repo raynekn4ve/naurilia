@@ -1,0 +1,1 @@
+Aine is the **lesser goddess** of the day and one of the twin gods of [[Aeythrea]], presiding over the Domain of **Light**. Her main region of worship is [[Aeythrea]], Her followers being the Aineia (*sing*. Aineian). Or, as a believer of both Her and Her brother, there are the Atlaineia (sing. Atlainean).

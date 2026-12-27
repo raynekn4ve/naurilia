@@ -1,0 +1,1 @@
+Kohen is the **greater god** of temples, clerics, and architecture, presiding over the Domain of **Knowledge**. His main region of worship is [[Zakotar]], His followers being the Koheni.

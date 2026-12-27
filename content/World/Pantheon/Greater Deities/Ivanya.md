@@ -1,0 +1,1 @@
+Ivanya (or as referred by Zhenya in Southern [[Serkovo]]) is the **greater deity** of gambling, chance, and sailors, presiding over the Domain of War. Their main region of worship is in [[Serkovo]], Their followers being the Zhenists or Zhenanins.

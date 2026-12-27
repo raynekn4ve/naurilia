@@ -1,0 +1,1 @@
+Atlair is the **lesser god** of the night and one of the twin gods of [[Aeythrea]]. His main region of worship is [[Aeythrea]], His followers being the Altaireia (*sing*. Atlairean). Or, as a believer of both Him and His sister, there are the Atlaineia (sing. Atlainean).
