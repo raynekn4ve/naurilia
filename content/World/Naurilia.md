@@ -6,7 +6,7 @@ Naurillia exists in one of the many [[Material Planes]] and is one of many to li
 With the two primordial gods came into existence, 
 
 ## Calendar
-With the two suns, Naurilia relies on the star closest to it. [[Caemijr † Nereus|Caemijr]] and [[Ikmis † Sera|Ikmis]] both allow the planet the same calendar, yet only the days and nights are inverted—this usually makes its appearance as the first day of the year being in a sense entirely *day* or entirely *night*. This phenomenon only occurs every five hundred years, when [[Seiraphine]] and [[Tealeaf]] shift roles during the [[Alternate Dissolution]]. Their corresponding sun drifts away from the system while the other draws closer like clockwork, the planets slowing to allow this shift. Thus, this makes for planets to continue the time of day with a constant source of light.
+With the two suns, Naurilia relies on the star closest to it. [[Caemijr † Nereus|Caemijr]] and [[Ikmis † Sera|Ikmis]] both allow the planet the same calendar, yet only the days and nights are inverted—this usually makes its appearance as the first day of the year being in a sense entirely *day* or entirely *night*. This phenomenon only occurs every five hundred years, when [[Seiraphine]] and [[Tealeaf]] shift roles during the [[Alternate Dissolution]]. Thus, this makes for the planet to continue the time of day with a constant source of light.
 
 Naurilia follows a rigid calendar of [[Ikmijr]], with eleven months and seven days in a week.
 

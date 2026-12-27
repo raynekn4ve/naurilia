@@ -4,4 +4,4 @@ title: Naurilia
 why bother.
 [[Naurilia]]
 
-[[2026-12-25]]
+[[724DA † 2026-12-25]]
