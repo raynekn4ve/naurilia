@@ -11,6 +11,6 @@ With the two suns, Naurilia relies on the star closest to it. [[Caemijr † Nere
 Naurilia follows a rigid calendar of [[Ikmijr]], with eleven months and seven days in a week.
 
 ## Geography
-Naurilia, as seem from afar, 
+Naurilia, as seem from afar, is a planet bathed in hues of a navy blue with distinct strokes of black from divine and mortal negligence, of the oncoming Blight.
 
 [^1]: A [[Serkovo|Serkovan]] gnome monk who played a critical role in [[Serkovo|Serkovan]]-[[Zakotar|Zakotari]] relations during [[The Age of Silence]].

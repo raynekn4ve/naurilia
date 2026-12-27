@@ -1,6 +1,7 @@
 ---
-title: Welcome to Quartz
+title: Naurilia
 ---
+why bother.
+[[Naurilia]]
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+[[2026-12-25]]

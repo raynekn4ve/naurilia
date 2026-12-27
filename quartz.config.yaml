@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: NAURILIA
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -15,10 +15,10 @@ configuration:
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
-    typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+    typography: # Schibsted Grotesk, Source Sans Pro, IBM Plex Mono
+      header: Calisto MT
+      body: Helvetica
+      code: Fira Code Medium
     colors:
       lightMode:
         light: "#faf8f8"
@@ -107,6 +107,7 @@ plugins:
     enabled: true
     options:
       theme: its-theme
+      mode: dark
       styleSettings: ./style-settings.json
   - source: "@quartz-community/explicit-publish"
     enabled: false
