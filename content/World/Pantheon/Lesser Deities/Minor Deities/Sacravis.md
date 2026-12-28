@@ -1,0 +1,1 @@
+Sacravis is the **minor god** of freedom, winds, the cold, and protection, believed to be of [[Xae'shun|Xaeren]] origin. There are no *particular* devotees of such a god; believers of His are merely called such—'devotee of Sacravis'.![[SACRAVIS.png|pw:float=right,40|334]]

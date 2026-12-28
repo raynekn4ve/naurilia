@@ -1,0 +1,45 @@
+With the primordial deities, Our Exalted [[Seiraphine]] and Our Undying [[Tealeaf]], came sculptures of the world's inhabitants: and into those sculptures, [[Seiraphine]] breathed life, and [[Tealeaf ]] consecrated mortality.
+
+The races are:
+- Human
+- Half-elf
+- Elf
+	- High Elf
+	- Drow Elf
+	- Wood Elf
+	- Astral Elf
+	- Sea Elf
+	- Shadar-kai
+	- Eladrin
+	- Pallid Elf
+- Halfling
+- Orc
+- Half-Orc
+- Dragonborn
+- Aasimar
+- Dwarf
+- Gnome
+- Goliath
+- Tiefling
+- Dhampir
+- Hexblood
+- Lupin
+- Reborn (in rare cases)
+- Faerie
+- Changeling
+- Genasi
+	- Earth Genasi
+	- Air Genasi
+	- Water Genasi
+	- Fire Genasi
+- Goblin
+- Minotaur
+- Centaur
+- Satyr
+- Tabaxi
+- Plasmoid
+- Kenku
+- Kobold
+- Manikin
+- Scourgeborn
+- The Disembodied (although appearing more as a punishment or curse relating to Our Lord [[Tealeaf]])

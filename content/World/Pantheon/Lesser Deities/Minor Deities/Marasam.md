@@ -1,0 +1,1 @@
+Marasam is the **minor deity** of famines, disease, and blights, believed to be of [[Zakotar|Zakotari]] origin. There are no *particular* devotees of such a deity; believers of Theirs are merely called such—'devotee of Marasam'.![[MARASAM.png|pw:float=right,40|351]]

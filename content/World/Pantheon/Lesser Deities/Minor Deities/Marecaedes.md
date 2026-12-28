@@ -1,0 +1,1 @@
+Marecaedes is the **minor goddess** of seas and lagoons, believed to be of [[Aeythrea|Aeythrean]] and [[Serkovo|Serkovan]] origin. There are no *particular* devotees of such a goddess; believers of Hers are merely called such—'devotee of Marecaedes'.

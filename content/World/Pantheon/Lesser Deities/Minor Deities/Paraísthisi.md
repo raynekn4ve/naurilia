@@ -1,0 +1,1 @@
+Sacravis is the **minor god** of music, bards, and oaths, believed to be of [[Zakotar|Zakotari]] or [[Aeythrea|Aeythrean]] origin. There are no *particular* devotees of such a god; believers of His are merely called such—'devotee of Paraísthisi'.![[PARAÍSTHISI.png|pw:float=right,40|324]]
