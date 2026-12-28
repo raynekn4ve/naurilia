@@ -1,30 +1,30 @@
-With the primordial deities, Our Exalted [[Seiraphine]] and Our Undying [[Tealeaf]], came sculptures of the world's inhabitants: and into those sculptures, [[Seiraphine]] breathed life, and [[Tealeaf ]] consecrated mortality.
+With the primordial deities, Our Exalted Lady [[Seiraphine]] and Our Undying Lord [[Tealeaf]], came sculptures of the world's inhabitants: and into those sculptures, [[Seiraphine]] breathed life, and [[Tealeaf ]] consecrated mortality.
 
 The races are:
-- Human
-- Half-elf
+- Human — first created by Our Undying Lord [[Tealeaf]].
+- Half-elf — first created by Our Exalted Lady [[Seiraphine]].
 - Elf
-	- High Elf
-	- Drow Elf
+	- High Elf ([[Seiraphine]])
+	- Drow Elf ([[Tealeaf]])
 	- Wood Elf
-	- Astral Elf
+	- Astral Elf ([[Seiraphine]])
 	- Sea Elf
-	- Shadar-kai
-	- Eladrin
+	- Shadar-kai ([[Tealeaf]])
+	- Eladrin ([[Seiraphine]])
 	- Pallid Elf
 - Halfling
 - Orc
 - Half-Orc
 - Dragonborn
-- Aasimar
+- Aasimar ([[Seiraphine]])
 - Dwarf
 - Gnome
 - Goliath
-- Tiefling
-- Dhampir
+- Tiefling ([[Tealeaf]])
+- Dhampir ([[Seiraphine]])
 - Hexblood
 - Lupin
-- Reborn (in rare cases)
+- Reborn (in rare cases) 
 - Faerie
 - Changeling
 - Genasi
@@ -36,10 +36,10 @@ The races are:
 - Minotaur
 - Centaur
 - Satyr
-- Tabaxi
+- Tabaxi ([[Seiraphine]])
 - Plasmoid
 - Kenku
 - Kobold
 - Manikin
 - Scourgeborn
-- The Disembodied (although appearing more as a punishment or curse relating to Our Lord [[Tealeaf]])
+- The Disembodied (although appearing more as a punishment or curse relating to Our Undying Lord [[Tealeaf]])
