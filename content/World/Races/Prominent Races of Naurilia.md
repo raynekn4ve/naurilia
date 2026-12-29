@@ -8,7 +8,7 @@ The races are:
 	- Drow Elf ([[Tealeaf]])
 	- Wood Elf
 	- Astral Elf ([[Seiraphine]])
-	- Sea Elf
+	- Sea Elf ([[Ianthe]])
 	- Shadar-kai ([[Tealeaf]])
 	- Eladrin ([[Seiraphine]])
 	- Pallid Elf
@@ -25,7 +25,7 @@ The races are:
 - Hexblood
 - Lupin
 - Reborn (in rare cases) 
-- Faerie
+- Faerie ([[Seiraphine]])
 - Changeling
 - Genasi
 	- Earth Genasi
@@ -41,5 +41,6 @@ The races are:
 - Kenku
 - Kobold
 - Manikin
-- Scourgeborn
+- Scourgeborn ([[Tealeaf]])
 - The Disembodied (although appearing more as a punishment or curse relating to Our Undying Lord [[Tealeaf]])
+- Siren

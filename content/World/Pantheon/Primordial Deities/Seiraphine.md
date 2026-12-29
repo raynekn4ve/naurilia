@@ -1,2 +1,5 @@
-![[OUR ARCHITECT OF PERMANENCE, LADY SEIRAPHINE.png|A painting of Our Lady Seiraphine's messenger, Aberia, in 5PA.|pw:float=right,40|pw:captions|284]]
-Seiraphine is the **primordial goddess** of life and the **Architect of Permanence**.
+>[!caption|left wsmall|300]
+>![[OUR ARCHITECT OF PERMANENCE, OUR EXALTED LADY SEIRAPHINE.png]]
+>A painting of Mother Seiraphine's messenger Aberia in 0PA
+
+**The Mother of the First Breath,** Lady Seiraphine is the **primordial goddess** of life and the **Architect of Permanence**.

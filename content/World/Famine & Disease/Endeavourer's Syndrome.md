@@ -1,0 +1,1 @@
+**Endeavourer's Syndrome** is a degenerative disease, especially prevalent in mountainous or cold regions of [[Xae'shun]] 
