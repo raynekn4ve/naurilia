@@ -1,1 +1,1 @@
-**Akrus Kyris** is a [[Tiefling]] [[Blood Hunter]] 
+**Akrus Kyris** is a [[Tiefling]] [[Blood Hunter]] of [[Zakotar|Zakotari]] origin.

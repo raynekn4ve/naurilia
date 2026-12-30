@@ -1,0 +1,1 @@
+Katerein Kant is an [[Elf|Elven]] [[Cleric]] of [[Xae'shun|Xaeren]] origin.
