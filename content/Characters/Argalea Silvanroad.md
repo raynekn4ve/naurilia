@@ -1,0 +1,1 @@
+**Argalea Silvanroad** is a [[Half-Elf]] [[Monk]] of [[Xae'shun|Xaeren]] origin and part of 

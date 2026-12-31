@@ -1,0 +1,1 @@
+**Skryvat Range** is a long mountain range in the north of [[Serkovo]] that spans across the continent
